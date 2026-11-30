@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chamados | O/S</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="system.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">O/S</span><span><strong>Central de chamados</strong><small>Ordens de serviço</small></span></a>
+    <div class="user-area"><span class="status-dot"></span><span class="user-identity"><strong id="userName">Usuário</strong><small id="userCargo"></small></span><span id="roleLabel" class="role-label"></span><button class="logout-button" id="logoutButton" type="button">Sair</button></div>
+  </header>
+  <main class="container">
+    <p id="appError" class="app-error" role="alert" hidden></p>
+    <section class="welcome"><div><p class="eyebrow">PAINEL DE ATENDIMENTO</p><h1>Olá, <span id="helloRole">Usuário</span></h1><p>Acompanhe seus chamados ou registre uma nova solicitação.</p></div><div class="welcome-action"><button class="button primary" id="newButton">＋ Novo chamado</button><p id="permissionNotice" class="permission-notice" hidden>Seu perfil não tem permissão para abrir chamados.</p></div></section>
+    <section class="stats" aria-label="Resumo dos chamados"><article class="stat-card"><span class="stat-icon green">↗</span><div><span class="stat-label">Abertos</span><strong id="openCount">0</strong></div></article><article class="stat-card"><span class="stat-icon gray">✓</span><div><span class="stat-label">Finalizados</span><strong id="closedCount">0</strong></div></article></section>
+    <section class="ticket-section"><div class="section-heading"><div><h2>Chamados</h2><p>Solicitações registradas recentemente</p></div><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar chamado" aria-label="Buscar chamado"></label></div><div id="ticketList" class="ticket-list"></div></section>
+    <footer>Central de O/S <span>·</span> Atendimento organizado, sem complicação.</footer>
+  </main>
+  <dialog id="ticketDialog"><form id="ticketForm"><div class="dialog-heading"><div><p class="eyebrow">NOVA SOLICITAÇÃO</p><h2>Abrir chamado</h2></div><button type="button" class="close-button" id="closeDialog" aria-label="Fechar">×</button></div><label>Assunto<input name="title" required maxlength="80" placeholder="Ex.: Computador não liga"></label><label>Descrição<textarea name="description" required maxlength="500" rows="4" placeholder="Conte um pouco mais sobre o problema"></textarea></label><label>Categoria<select name="category"><option>Suporte técnico</option><option>Acesso e senha</option><option>Equipamento</option><option>Outro</option></select></label><div class="dialog-actions"><button type="button" class="button secondary" id="cancelDialog">Cancelar</button><button class="button primary" type="submit">Criar chamado</button></div></form></dialog>
+  <dialog id="noteDialog"><form id="noteForm"><div class="dialog-heading"><div><p class="eyebrow">ENCERRAMENTO</p><h2>Finalizar chamado</h2></div><button type="button" class="close-button" id="closeNote" aria-label="Fechar">×</button></div><p class="helper">Registre uma observação para deixar o atendimento documentado.</p><label>Observação<textarea name="note" required maxlength="500" rows="4" placeholder="Descreva o que foi feito"></textarea></label><div class="dialog-actions"><button type="button" class="button secondary" id="cancelNote">Cancelar</button><button class="button primary" type="submit">Finalizar chamado</button></div></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

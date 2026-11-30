@@ -1,0 +1,52 @@
+{
+    "roles": {
+        "admin": {
+            "label": "Administrador",
+            "permissions": {
+                "openTicket": true,
+                "closeTicket": true
+            }
+        },
+        "user": {
+            "label": "Usuário",
+            "permissions": {
+                "openTicket": true,
+                "closeTicket": false
+            }
+        }
+    },
+    "departmentByCargo": {
+        "Adiministrador de T.I": {
+            "department": "T.I"
+        },
+        "Auxiliar financeiro": {
+            "department": "Financeiro"
+        },
+        "Auxiliar de faturamento": {
+            "department": "Faturamento"
+        },
+        "Estoque": {
+            "department": "Estoque"
+        }
+    },
+    "user": [
+        {
+            "id": 1,
+            "name": "Gabriel souza Barros",
+            "username": "gsb4665004",
+            "email": "gsb4665004@gmail.com",
+            "pass": "123456",
+            "cargo": "Adiministrador de T.I",
+            "role": "admin"
+        },
+        {
+            "id": 1,
+            "name": "Gabriel souza Barros",
+            "username": "example",
+            "email": "example@gmail.com",
+            "pass": "123456",
+            "cargo": "Auxiliar financeiro",
+            "role": "user"
+        }
+    ]
+}

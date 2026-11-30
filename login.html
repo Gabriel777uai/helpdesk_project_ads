@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8f5">
+  <title>Entrar | Central de chamados</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-body">
+  <main class="login-page">
+    <section class="login-card" aria-labelledby="loginTitle">
+      <a class="login-brand" href="index.html" aria-label="Central de chamados">
+        <span class="login-brand-mark" aria-hidden="true">O/S</span>
+        <span><strong>Central de chamados</strong><small>Ordens de serviço</small></span>
+      </a>
+
+      <div class="login-heading">
+        <p class="eyebrow">BEM-VINDO DE VOLTA</p>
+        <h1 id="loginTitle">Acesse sua conta</h1>
+        <p>Entre para acompanhar e organizar seus chamados.</p>
+      </div>
+
+      <form class="login-form" id="loginForm">
+        <label for="identifier">Usuário ou e-mail</label>
+        <input id="identifier" name="identifier" type="text" autocomplete="username" placeholder="Digite seu usuário ou e-mail" required>
+
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+
+        <button class="button primary login-submit" type="submit">Entrar</button>
+        <p id="loginError" class="login-error" role="alert" hidden></p>
+      </form>
+
+      <p class="login-demo"><span aria-hidden="true">i</span> Acesso demonstrativo: as credenciais são lidas do arquivo de mocks e não são protegidas por um servidor.</p>
+    </section>
+    <footer class="login-footer">Central de O/S <span>·</span> Atendimento organizado, sem complicação.</footer>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
