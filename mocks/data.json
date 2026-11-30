@@ -40,10 +40,28 @@
             "role": "admin"
         },
         {
-            "id": 1,
+            "id": 2,
             "name": "Gabriel souza Barros",
             "username": "example",
-            "email": "example@gmail.com",
+            "email": "example1@gmail.com",
+            "pass": "123456",
+            "cargo": "Auxiliar financeiro",
+            "role": "user"
+        },
+        {
+            "id": 3,
+            "name": "Clayton",
+            "username": "example",
+            "email": "example2@gmail.com",
+            "pass": "123456",
+            "cargo": "Auxiliar financeiro",
+            "role": "user"
+        },
+        {
+            "id": 3,
+            "name": "Pedrinhozinho",
+            "username": "example",
+            "email": "example3@gmail.com",
             "pass": "123456",
             "cargo": "Auxiliar financeiro",
             "role": "user"
